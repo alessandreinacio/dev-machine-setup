@@ -1,2 +1,3 @@
-# dev-machine-setup
-Automação pessoal para configuração rápida de ambiente de desenvolvimento, instalação de ferramentas e padronização de SO.
+# 💻 Dev Machine Setup
+
+Scripts que uso para configurar meu ambiente de desenvolvimento.
